@@ -1,0 +1,32 @@
+# --- Python ---
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.python-version
+
+# --- Herramientas (uv, mypy, ruff) ---
+.uv/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+htmlcov/
+.coverage
+.coverage.*
+
+# --- PyCharm / IntelliJ ---
+.idea/
+*.iml
+
+# --- Seguridad (Variables de entorno) ---
+.env
+.env.*
+!.env.example
+
+# --- Sistema ---
+.DS_Store
+Thumbs.db
+
+# Metadatos de empaquetado de Python
+*.egg-info/
+/site/
