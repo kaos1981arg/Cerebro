@@ -1,12 +1,10 @@
-# 🚀 Python Starter Template
+## 🚀 Cerebro
 
-Bienvenido a la documentación oficial de **nombre-proyecto**. Esta plantilla está diseñada para ofrecer un entorno de desarrollo moderno, rápido y tipado utilizando `uv`.
-
+Bienvenido a la documentación oficial de **Cerebro**.
 ---
 
 ## 🎯 Propósito
-Una breve descripción de qué hace este proyecto.
-*Ejemplo: "Esta herramienta automatiza el análisis de datos financieros del mercado Merval utilizando indicadores técnicos avanzados."*
+Esta herramienta automatiza la utilizacion de distintos algoritmos de RL.
 
 ---
 
